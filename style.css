@@ -1,0 +1,76 @@
+:root{
+  --gold: #b8860b;
+  --gold-deep: #a06f06;
+  --green: #114b2b; /* deep green */
+  --ivory: #fbf8f5;
+  --muted: #6b6b6b;
+  --deep: #0f1724;
+  --card: #ffffff;
+  --radius: 12px;
+  --shadow: 0 12px 36px rgba(15,23,36,0.08);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, Poppins, Arial, sans-serif;background:var(--ivory);color:var(--deep);-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+
+.container{max-width:1100px;margin:0 auto;padding:18px}
+
+/* HEADER */
+.header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%}
+.brand{display:flex;align-items:center;gap:12px}
+.logo-badge{width:56px;height:56;border-radius:10px;background:linear-gradient(135deg,var(--gold),#ffd77a);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;color:var(--green)}
+.brand-title{font-family:'Playfair Display',serif;font-size:20px;color:var(--green)}
+.nav{display:flex;gap:18px;align-items:center}
+.nav a{color:var(--deep);font-weight:600;padding:8px 10px;border-radius:8px}
+.nav a.active{background:rgba(184,134,11,0.08);color:var(--gold-deep);font-weight:700}
+
+/* HERO */
+.hero{display:flex;align-items:center;gap:28px;padding:28px 6%;background:linear-gradient(180deg,rgba(17,75,43,0.9),rgba(17,75,43,0.7)), url('images/hero.jpg') center/cover fixed no-repeat;color:#fff;border-bottom:1px solid rgba(0,0,0,0.04)}
+.hero-left{flex:1;max-width:680px}
+.eyebrow{display:inline-block;background:rgba(255,255,255,0.06);padding:8px 12px;border-radius:999px;font-weight:700;color:rgba(255,255,255,0.95)}
+.hero-title{font-family:'Playfair Display',serif;font-size:38px;margin:12px 0;line-height:1.02}
+.hero-lead{color:rgba(255,255,255,0.9);font-size:16px}
+.hero-cta{display:flex;gap:12px;margin-top:18px}
+.btn{padding:12px 18px;border-radius:10px;font-weight:700;cursor:pointer;display:inline-block}
+.btn-primary{background:linear-gradient(135deg,var(--gold),#ffd97a);color:var(--green)}
+.btn-outline{background:transparent;border:1px solid rgba(255,255,255,0.14);color:#fff}
+
+/* SECTIONS */
+.section{padding:44px 6%}
+.section h2{font-family:'Playfair Display',serif;font-size:22px;margin-bottom:12px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border-radius:12px;padding:16px;box-shadow:var(--shadow)}
+.muted{color:var(--muted);font-size:14px}
+
+/* PACKAGES */
+.pkg-row{display:flex;gap:14px;align-items:stretch}
+.pkg{flex:1;padding:14px;border-radius:12px;background:linear-gradient(180deg,#fff,#fffefc);border:1px solid rgba(168,118,14,0.06);box-shadow:var(--shadow)}
+
+/* GALLERY/PROJECTS */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gallery img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+
+/* CONTACT */
+.form{max-width:520px;margin:0}
+.form input,.form textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #eee;margin-bottom:10px;font-size:14px}
+
+/* FOOTER */
+.footer{background:#fff8f2;padding:20px;text-align:center;color:var(--muted)}
+
+/* WHATSAPP FAB */
+.wa-fab{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:12px 14px;border-radius:999px;box-shadow:0 14px 40px rgba(0,0,0,0.18);z-index:200;display:flex;align-items:center;gap:10px}
+
+/* RESPONSIVE */
+@media(max-width:1000px){
+  .grid-3{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .pkg-row{flex-direction:column}
+}
+@media(max-width:700px){
+  .hero{flex-direction:column;padding:28px 6%}
+  .hero-title{font-size:26px}
+  .nav{display:none}
+  .header{padding:12px}
+  .logo-badge{width:46px;height:46}
+}
